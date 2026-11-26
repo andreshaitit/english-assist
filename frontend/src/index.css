@@ -1,0 +1,15 @@
+:root {
+  color-scheme: dark;
+  font: 16px/145% system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0f0f13;
+  color: #e6e6e6;
+}
+
+#root {
+  height: 100%;
+}
